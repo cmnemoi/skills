@@ -74,6 +74,14 @@ Guide for writing and reviewing unit tests. Use when adding tests, fixing brittl
 npx skills add https://github.com/cmnemoi/skills --skill write-unit-tests
 ```
 
+### test-design
+
+Systematic test design for use cases and business rules. Discover invariants, preconditions, postconditions and frame conditions; choose equivalence classes, boundaries, decision tables, state transitions, property-based and concurrency tests; audit behavioral coverage without confusing implementation observations with requirements.
+
+```bash
+npx skills add https://github.com/cmnemoi/skills --skill test-design
+```
+
 ### micro-design
 
 Personal micro-design heuristics for writing and refactoring code. Use whenever writing new code or refactoring existing code, in any language. Covers naming conditions, placing responsibilities, value objects, rich entities, predicates, duplication, names, comments, and how far a refactoring should go. Does not cover tests or architecture.
