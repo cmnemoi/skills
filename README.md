@@ -114,3 +114,11 @@ Turn raw technical material into a blog article people click, read, remember and
 npx skills add https://github.com/cmnemoi/skills --skill blog-technique-charles
 ```
 
+
+### implement-feature
+
+Implement a feature one spec rule at a time: plan the batch of rules, write each rule with its ZOMBIES matrix and attacks, turn every matrix line into a DSL test run in memory and end to end, make it pass in TDD, run mutation testing, fix the spec when the code reveals a gap, and stop for approval with the same progress report every time. Orchestrates `spec-driven-development`, `dsl-driven-testing`, `write-unit-tests` and `micro-design`.
+
+```bash
+npx skills add https://github.com/cmnemoi/skills --skill implement-feature
+```
